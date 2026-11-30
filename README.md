@@ -21,7 +21,7 @@ I'm a Software Engineer focused on designing and developing secure, scalable, an
 - 🤖 Working with **Artificial Intelligence, Machine Learning, and LLM Applications**
 - 🎓 Master's in Cybersecurity with an emphasis in Data Analytics from **Webster University**
 - 📍 Based in Missouri, USA
-- 📫 Reach me at **sulavk108.com**
+- 📫 Reach me at **sulavk108@gmail.com**
 
 ---
 
