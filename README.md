@@ -115,7 +115,7 @@ I'm a Software Engineer focused on designing and developing secure, scalable, an
 
 ---
 ### 🛡️ Insurance Claims Management System
-**Tech Stack: **Java 17, Spring Boot, React, TypeScript, MySQL, JUnit, Mockito, Playwright
+**Tech Stack:** Java 17, Spring Boot, React, TypeScript, MySQL, JUnit, Mockito, Playwright
 - Developed a full-stack application for managing insurance policies and claims.
 - Built RESTful APIs using Spring Boot, Spring Data JPA, and Hibernate.
 - Designed responsive user interfaces using React and TypeScript.
@@ -127,7 +127,7 @@ I'm a Software Engineer focused on designing and developing secure, scalable, an
 
 ---
 **###🏢 Insurance Management System — Core Java**
-**Tech Stack: **Java, OOP, Collections Framework, Exception Handling, Git
+**Tech Stack:** Java, OOP, Collections Framework, Exception Handling, Git
 - Developed an insurance management application using Core Java.
 - Implemented separate workflows for administrators and customers.
 - Designed insurance policy, category, and subcategory management functionality.
@@ -148,7 +148,7 @@ I'm a Software Engineer focused on designing and developing secure, scalable, an
 
 ---
 ### 🎓 Student Management & Spring Bean Application
-**Tech Stack: **Java, Spring Core, Maven, XML, Dependency Injection, Git
+**Tech Stack:** Java, Spring Core, Maven, XML, Dependency Injection, Git
 - Developed a Java application using the Spring Framework.
 - Implemented dependency injection and inversion of control (IoC).
 - Configured Spring beans using XML-based configuration.
