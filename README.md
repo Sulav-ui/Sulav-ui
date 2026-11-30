@@ -83,34 +83,59 @@ I'm a Software Engineer focused on designing and developing secure, scalable, an
 
 ### Software Engineer — UnitedHealth Group
 **July 2025 – Present**
+- Develop Java 21 and Spring Boot microservices supporting healthcare claims processing, eligibility verification, and member data management.
+- Build RESTful APIs and event-driven integrations using Apache Kafka, EDI X12, and HL7/FHIR.
+- Develop responsive React and Angular applications integrated with backend services and SQL Server
+- Implement secure authentication and authorization using Spring Security, OAuth 2.0, JWT, and RBAC.
+- Optimize database performance using Spring Data JPA, Hibernate, and SQL query tuning.
+- Support cloud deployments using Azure, Docker, Kubernetes, Terraform, Jenkins, and GitHub Actions.
 
-- Develop Java and Spring Boot microservices for healthcare applications.
-- Build REST APIs and event-driven systems using Apache Kafka.
-- Work with React, Angular, and SQL Server.
-- Implement authentication and authorization using Spring Security, OAuth 2.0, and JWT.
-- Support cloud deployments using Azure, Kubernetes, Terraform, and CI/CD pipelines.
-
-### Software Engineer — JPMorgan Chase
-**January 2024 – June 2025**
-
-- Developed Java 17 and Spring Boot microservices for banking applications.
-- Built secure REST APIs and event-driven transaction processing systems.
-- Worked with PostgreSQL, MongoDB, and DynamoDB.
-- Deployed applications using AWS, Docker, and Kubernetes.
-- Automated testing and deployments with Jenkins and GitHub Actions.
+### Software Engineer — Cedar Gate Technologies
+**April 2021 – December 2023**
+- Developed scalable full-stack applications using React, Next.js, TypeScript, and Node.js.
+- Designed and optimized 40+ REST and GraphQL APIs using PostgreSQL and Redis, reducing API response times by 35%.
+- Improved frontend performance through code splitting, lazy loading, and server-side rendering.
+- Integrated an AI-powered support assistant using LLMs, RAG, and vector search.
+- Implemented secure authentication using OAuth 2.0 and JWT.
+- Automated cloud deployments using AWS Lambda, Docker, and GitHub Actions.
 
 ### Software Engineer — Fusemachines
-**February 2021 – December 2023**
-
-- Developed backend APIs using Java, Python, and FastAPI.
-- Built AI-integrated applications using LLMs and Retrieval-Augmented Generation.
-- Worked with LangChain, vector databases, and machine learning frameworks.
-- Developed cloud-based microservices and automated workflows.
+**February 2018 – March 2021**
+- Developed backend REST APIs and microservices using Java, Python, FastAPI, and Flask.
+- Built AI-enabled services supporting machine learning model inference and predictive analytics.
+- Implemented document retrieval and similarity search using Hugging Face Transformers, FAISS, and Elasticsearch.
+- Developed event-driven data processing services using Apache Kafka and PostgreSQL.
+- Automated ETL pipelines and background workflows using Apache Airflow, Celery, and Redis.
+- Supported secure cloud deployments using AWS, Docker, Kubernetes, and Jenkins.
 
 ---
 
 ## 🚀 Featured Project
 
+
+---
+### 🛡️ Insurance Claims Management System
+**Tech Stack: **Java 17, Spring Boot, React, TypeScript, MySQL, JUnit, Mockito, Playwright
+- Developed a full-stack application for managing insurance policies and claims.
+- Built RESTful APIs using Spring Boot, Spring Data JPA, and Hibernate.
+- Designed responsive user interfaces using React and TypeScript.
+- Implemented CRUD operations, search, filtering, pagination, and input validation.
+- Integrated MySQL for persistent data storage and management.
+- Implemented centralized exception handling and layered architecture.
+- Achieved approximately 97% service-layer instruction coverage using JUnit, Mockito, and JaCoCo.
+- Configured Playwright for end-to-end testing
+
+---
+**###🏢 Insurance Management System — Core Java**
+**Tech Stack: **Java, OOP, Collections Framework, Exception Handling, Git
+- Developed an insurance management application using Core Java.
+- Implemented separate workflows for administrators and customers.
+- Designed insurance policy, category, and subcategory management functionality.
+- Enabled customers to purchase and view insurance policies.
+- Implemented custom exception handling and input validation.
+- Applied object-oriented programming principles to build modular and maintainable code.
+
+---
 ### 🏠 NYC Housing Price Analysis & Prediction
 
 **Tech Stack:** Python, Pandas, Scikit-learn, Matplotlib
@@ -122,6 +147,13 @@ I'm a Software Engineer focused on designing and developing secure, scalable, an
 - Improved prediction performance through feature engineering.
 
 ---
+### 🎓 Student Management & Spring Bean Application
+**Tech Stack: **Java, Spring Core, Maven, XML, Dependency Injection, Git
+- Developed a Java application using the Spring Framework.
+- Implemented dependency injection and inversion of control (IoC).
+- Configured Spring beans using XML-based configuration.
+- Established relationships between Student, College, and Address objects.
+- Utilized ApplicationContext for bean initialization and management.
 
 ## 🎓 Education
 
