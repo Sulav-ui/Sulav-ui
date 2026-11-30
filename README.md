@@ -126,7 +126,7 @@ I'm a Software Engineer focused on designing and developing secure, scalable, an
 - Configured Playwright for end-to-end testing
 
 ---
-**###🏢 Insurance Management System — Core Java**
+### 🏢 Insurance Management System — Core Java
 **Tech Stack:** Java, OOP, Collections Framework, Exception Handling, Git
 - Developed an insurance management application using Core Java.
 - Implemented separate workflows for administrators and customers.
