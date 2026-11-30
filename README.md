@@ -23,7 +23,7 @@ I'm a Software Engineer focused on designing and developing secure, scalable, an
 - 🤖 Working with **Artificial Intelligence, Machine Learning, and LLM Applications**
 - 🎓 Master's in Cybersecurity with an emphasis in Data Analytics from **Webster University**
 - 📍 Based in Missouri, USA
-- 📫 Reach me at **ksulav10@gmail.com**
+- 📫 Reach me at **sulavk108.com**
 
 ---
 
@@ -160,13 +160,7 @@ Tribhuvan University — Kathmandu, Nepal
 
 ---
 
-## 🐍 GitHub Contribution Snake
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Sulav-ui/Sulav-ui/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-
-</div>
 
 ---
 
