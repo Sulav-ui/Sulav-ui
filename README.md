@@ -6,8 +6,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00BFFF&center=true&vCenter=true&width=850&lines=Java+%7C+Spring+Boot+%7C+Microservices;React+%7C+Angular+%7C+REST+APIs;AWS+%7C+Azure+%7C+Docker+%7C+Kubernetes;Cybersecurity+%7C+Cloud+%7C+AI;Building+Secure+and+Scalable+Applications" alt="Typing Animation" />
 
-<img src="https://komarev.com/ghpvc/?username=Sulav-ui&label=Profile+Views&color=0e75b6&style=flat" alt="Profile Views" />
-
 </div>
 
 ---
@@ -150,13 +148,6 @@ Tribhuvan University — Kathmandu, Nepal
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sulav-ui&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
-
-</div>
 
 ---
 
@@ -168,7 +159,7 @@ Tribhuvan University — Kathmandu, Nepal
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/sulavkhatri1/">
+<a href="https://www.linkedin.com/in/sulavkhatri10/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
