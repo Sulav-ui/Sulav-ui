@@ -166,24 +166,6 @@ Tribhuvan University — Kathmandu, Nepal
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Sulav-ui&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sulav-ui&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-<img src="https://streak-stats.demolab.com?user=Sulav-ui&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-
----
-
-
 
 ---
 
