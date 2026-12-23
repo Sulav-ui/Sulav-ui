@@ -112,7 +112,18 @@ I'm a Software Engineer focused on designing and developing secure, scalable, an
 
 ## 🚀 Featured Project
 
-
+### 🛒 E-Commerce Management System
+Tech Stack: Java 17, Spring Boot, React, Spring Security, Spring Data JPA, Hibernate, SQL, Stripe, JWT, Postman, Maven, Git
+- Developed an end-to-end e-commerce platform with dedicated customer and administrative portals.
+- Designed RESTful APIs using Spring Boot, Spring Data JPA, and Hibernate with a layered architecture.
+- Implemented product catalogs, shopping carts, wishlists, coupons, reviews, and order management.
+- Designed transactional checkout workflows with inventory management and stock reservations to maintain data consistency.
+- Integrated Stripe payments with webhook processing, payment status synchronization, and automated retry mechanisms.
+- Implemented end-to-end order lifecycle management, including cancellations, refunds, and shipment tracking.
+- Secured application endpoints using JWT authentication, Spring Security, and role-based access control.
+- Built responsive React interfaces and implemented centralized exception handling and input validation.
+- Validated REST APIs using Postman and maintained source code through Git and GitHub.
+  
 ---
 ### 🛡️ Insurance Claims Management System
 **Tech Stack:** Java 17, Spring Boot, React, TypeScript, MySQL, JUnit, Mockito, Playwright
@@ -145,15 +156,6 @@ I'm a Software Engineer focused on designing and developing secure, scalable, an
 - Developed regression models to predict housing prices.
 - Evaluated model performance using R² and RMSE.
 - Improved prediction performance through feature engineering.
-
----
-### 🎓 Student Management & Spring Bean Application
-**Tech Stack:** Java, Spring Core, Maven, XML, Dependency Injection, Git
-- Developed a Java application using the Spring Framework.
-- Implemented dependency injection and inversion of control (IoC).
-- Configured Spring beans using XML-based configuration.
-- Established relationships between Student, College, and Address objects.
-- Utilized ApplicationContext for bean initialization and management.
 
 ## 🎓 Education
 
