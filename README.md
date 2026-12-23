@@ -113,7 +113,7 @@ I'm a Software Engineer focused on designing and developing secure, scalable, an
 ## 🚀 Featured Project
 
 ### 🛒 E-Commerce Management System
-Tech Stack: Java 17, Spring Boot, React, Spring Security, Spring Data JPA, Hibernate, SQL, Stripe, JWT, Postman, Maven, Git
+**Tech Stack:** Java 17, Spring Boot, React, Spring Security, Spring Data JPA, Hibernate, SQL, Stripe, JWT, Postman, Maven, Git
 - Developed an end-to-end e-commerce platform with dedicated customer and administrative portals.
 - Designed RESTful APIs using Spring Boot, Spring Data JPA, and Hibernate with a layered architecture.
 - Implemented product catalogs, shopping carts, wishlists, coupons, reviews, and order management.
